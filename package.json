@@ -1,0 +1,12 @@
+{
+  "name": "kael",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Kael project",
+  "scripts": {
+    "dev": "echo 'Add your dev command'",
+    "build": "echo 'Add your build command'",
+    "lint": "echo 'Add your lint command'"
+  },
+  "packageManager": "pnpm@9.14.2"
+}
